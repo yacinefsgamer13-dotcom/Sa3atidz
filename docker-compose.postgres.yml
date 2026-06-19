@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: watch-store-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: watch_store
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in your shell or compose env file}
+    ports:
+      - "5432:5432"
+    volumes:
+      - watch-store-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  watch-store-postgres-data:

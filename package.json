@@ -1,0 +1,33 @@
+{
+  "name": "watch-store-system",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "desktop"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev": "npm-run-all --parallel dev:backend dev:frontend",
+    "dev:clean": "npm --workspace backend run free-ports && npm run dev",
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "dev:desktop": "npm-run-all --parallel dev:backend desktop:app",
+    "desktop:app": "npm --workspace desktop run dev",
+    "build": "npm-run-all build:backend build:frontend build:desktop",
+    "build:backend": "npm --workspace backend run build",
+    "build:frontend": "npm --workspace frontend run build",
+    "build:desktop": "npm --workspace desktop run build",
+    "validate": "npm-run-all preflight validate:schemas build",
+    "validate:schemas": "npm --workspace backend run validate:schemas",
+    "verify:gmail-smtp": "npm --workspace backend run verify:gmail-smtp",
+    "seed": "npm --workspace backend run seed",
+    "preflight": "npm --workspace backend run preflight",
+    "backup": "npm --workspace backend run backup",
+    "verify:postgres": "npm --workspace backend run verify:postgres"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}

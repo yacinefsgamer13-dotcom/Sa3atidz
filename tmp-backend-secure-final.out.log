@@ -1,0 +1,26 @@
+{"timestamp":"2026-05-01T16:47:19.098Z","level":"info","event":"server_started","port":5000,"dbClient":"sqlite","storageDriver":"local","nodeEnv":"development"}
+{"timestamp":"2026-05-01T16:47:21.277Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:21 +0000] \"GET /api/health HTTP/1.1\" 200 15 \"-\" \"Mozilla/5.0 (Windows NT; Windows NT 10.0; fr-FR) WindowsPowerShell/5.1.19041.6456\""}
+{"timestamp":"2026-05-01T16:47:52.951Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:52 +0000] \"GET /api/auth/csrf-token HTTP/1.1\" 200 64 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:53.590Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:53 +0000] \"POST /api/auth/login HTTP/1.1\" 202 557 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:53.622Z","level":"warn","event":"suspicious_login_detected","adminId":1,"username":"admin","ip":"::1","deviceFingerprint":"qa-session-a-fingerprint","deviceLabel":"qa-session-a"}
+{"timestamp":"2026-05-01T16:47:53.623Z","level":"audit","event":"admin_login_succeeded","adminId":1,"username":"admin","ip":"::1","twoFactor":true,"sessionId":"74265b0b-496a-4806-bf6f-814db7ceaccc"}
+{"timestamp":"2026-05-01T16:47:53.625Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:53 +0000] \"POST /api/auth/verify-2fa HTTP/1.1\" 200 150 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:53.640Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:53 +0000] \"POST /api/auth/refresh HTTP/1.1\" 200 76 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:53.672Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:53 +0000] \"GET /api/auth/csrf-token HTTP/1.1\" 200 64 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:54.392Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:54 +0000] \"POST /api/auth/login HTTP/1.1\" 202 557 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:54.424Z","level":"warn","event":"suspicious_login_detected","adminId":1,"username":"admin","ip":"::1","deviceFingerprint":"qa-session-b-fingerprint","deviceLabel":"qa-session-b"}
+{"timestamp":"2026-05-01T16:47:54.425Z","level":"audit","event":"admin_login_succeeded","adminId":1,"username":"admin","ip":"::1","twoFactor":true,"sessionId":"520aae22-58d5-460c-b3ee-0330309693b0"}
+{"timestamp":"2026-05-01T16:47:54.427Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:54 +0000] \"POST /api/auth/verify-2fa HTTP/1.1\" 200 150 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:54.439Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:54 +0000] \"GET /api/auth/sessions HTTP/1.1\" 200 1500 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:54.470Z","level":"audit","event":"admin_session_revoked","adminId":1,"username":"admin","sessionId":"520aae22-58d5-460c-b3ee-0330309693b0"}
+{"timestamp":"2026-05-01T16:47:54.472Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:54 +0000] \"POST /api/auth/sessions/revoke HTTP/1.1\" 204 - \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:54.480Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:54 +0000] \"GET /api/auth/me HTTP/1.1\" 401 52 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:54.493Z","level":"audit","event":"admin_logout_all_sessions","adminId":1,"username":"admin","sessionId":"74265b0b-496a-4806-bf6f-814db7ceaccc"}
+{"timestamp":"2026-05-01T16:47:54.499Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:54 +0000] \"POST /api/auth/logout-all HTTP/1.1\" 204 - \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:47:54.503Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:47:54 +0000] \"GET /api/auth/me HTTP/1.1\" 401 37 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:48:14.052Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:48:14 +0000] \"GET /api/health HTTP/1.1\" 200 15 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:48:14.504Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:48:14 +0000] \"GET /api/auth/csrf-token HTTP/1.1\" 200 64 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:48:15.214Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:48:15 +0000] \"POST /api/auth/login HTTP/1.1\" 202 542 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:48:15.244Z","level":"audit","event":"admin_login_succeeded","adminId":1,"username":"admin","ip":"::1","twoFactor":true,"sessionId":"4eafca3a-036a-4f55-ac54-3d2cbf5ad6fa"}
+{"timestamp":"2026-05-01T16:48:15.249Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:48:15 +0000] \"POST /api/auth/verify-2fa HTTP/1.1\" 200 151 \"-\" \"node\""}
+{"timestamp":"2026-05-01T16:48:15.254Z","level":"info","event":"http_request","message":"::1 - - [01/May/2026:16:48:15 +0000] \"GET /api/auth/sessions HTTP/1.1\" 200 325 \"-\" \"node\""}

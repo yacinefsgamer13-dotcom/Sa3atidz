@@ -1,0 +1,402 @@
+
+> watch-store-system@1.0.0 dev
+> npm-run-all --parallel dev:backend dev:frontend
+
+
+> watch-store-system@1.0.0 dev:frontend
+> npm --workspace frontend run dev
+
+
+> watch-store-system@1.0.0 dev:backend
+> npm --workspace backend run dev
+
+
+> backend@1.0.0 dev
+> nodemon --config nodemon.json src/server.js
+
+
+> frontend@1.0.0 dev
+> vite
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): src\**\* scripts\**\*[39m
+[33m[nodemon] watching extensions: js,json,sql[39m
+[32m[nodemon] starting `node src/server.js`[39m
+
+  [32m[1mVITE[22m v6.4.2[39m  [2mready in [0m[1m431[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+{"timestamp":"2026-06-18T22:48:02.974Z","level":"info","event":"auth_http_config","allowedOrigins":["http://localhost:5173","http://localhost:5174","http://127.0.0.1:5173","http://127.0.0.1:5174","https://myfrontend.vercel.app"],"corsCredentials":true,"cookieSameSite":"lax","cookieSecure":false,"nodeEnv":"development"}
+{"timestamp":"2026-06-18T22:48:02.982Z","level":"info","event":"server_started","port":5000,"publicServerUrl":"https://my-backend.onrender.com","dbClient":"sqlite","storageDriver":"local","nodeEnv":"development"}
+{"timestamp":"2026-06-18T22:49:42.793Z","level":"info","event":"csrf_cookie_created","path":"/api/products","method":"GET","cookieName":"ws_csrf","sameSite":"lax","secure":false}
+{"timestamp":"2026-06-18T22:49:42.795Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:42.815Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:42 +0000] \"GET /api/products HTTP/1.1\" 200 5268 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:42.818Z","level":"info","event":"csrf_cookie_created","path":"/api/products/meta","method":"GET","cookieName":"ws_csrf","sameSite":"lax","secure":false}
+{"timestamp":"2026-06-18T22:49:42.818Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/meta","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:42.821Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:42 +0000] \"GET /api/products/meta HTTP/1.1\" 200 122 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:42.824Z","level":"info","event":"csrf_cookie_created","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf","sameSite":"lax","secure":false}
+{"timestamp":"2026-06-18T22:49:42.825Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:42.829Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:42 +0000] \"GET /api/settings/public HTTP/1.1\" 200 315 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:42.838Z","level":"info","event":"csrf_cookie_created","path":"/api/products","method":"GET","cookieName":"ws_csrf","sameSite":"lax","secure":false}
+{"timestamp":"2026-06-18T22:49:42.844Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:42.872Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:42 +0000] \"GET /api/products HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:42.878Z","level":"info","event":"csrf_cookie_created","path":"/api/products/meta","method":"GET","cookieName":"ws_csrf","sameSite":"lax","secure":false}
+{"timestamp":"2026-06-18T22:49:42.879Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/meta","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:42.882Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:42 +0000] \"GET /api/products/meta HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:42.884Z","level":"info","event":"csrf_cookie_created","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf","sameSite":"lax","secure":false}
+{"timestamp":"2026-06-18T22:49:42.889Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:42.893Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:42 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:53.240Z","level":"info","event":"csrf_cookie_present","path":"/api/products","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:49:53.241Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:53.251Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:53 +0000] \"GET /api/products HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:53.254Z","level":"info","event":"csrf_cookie_present","path":"/api/products","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:49:53.256Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:53.271Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:53 +0000] \"GET /api/products HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:53.273Z","level":"info","event":"csrf_cookie_present","path":"/api/products/meta","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:49:53.274Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/meta","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:53.276Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:53 +0000] \"GET /api/products/meta HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:53.278Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:49:53.279Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:53.284Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:53 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:53.287Z","level":"info","event":"csrf_cookie_present","path":"/api/products/meta","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:49:53.289Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/meta","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:53.291Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:53 +0000] \"GET /api/products/meta HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:49:53.293Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:49:53.294Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:49:53.296Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:49:53 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:50:11.095Z","level":"info","event":"csrf_cookie_created","path":"/api/products","method":"GET","cookieName":"ws_csrf","sameSite":"lax","secure":false}
+{"timestamp":"2026-06-18T22:50:11.096Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:50:11.103Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:50:11 +0000] \"GET /api/products HTTP/1.1\" 200 5268 \"-\" \"Mozilla/5.0 (Windows NT; Windows NT 10.0; fr-FR) WindowsPowerShell/5.1.19041.6456\""}
+{"timestamp":"2026-06-18T22:51:20.649Z","level":"info","event":"csrf_cookie_present","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:51:20.650Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:51:20.652Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:51:20 +0000] \"GET /api/products/codex-variant-ui-1781823030011 HTTP/1.1\" 200 1911 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:51:20.654Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:51:20.654Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:51:20.656Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:51:20 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:51:20.657Z","level":"info","event":"csrf_cookie_present","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:51:20.658Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:51:20.660Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:51:20 +0000] \"GET /api/products/codex-variant-ui-1781823030011 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:51:20.661Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:51:20.662Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:51:20.663Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:51:20 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:54:04.363Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:54:04.364Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:54:04.366Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:54:04 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:54:04.368Z","level":"info","event":"csrf_cookie_present","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:54:04.369Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:54:04.375Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:54:04 +0000] \"GET /api/products/codex-variant-ui-1781823030011 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:54:04.396Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:54:04.398Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:54:04.409Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:54:04 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:54:04.410Z","level":"info","event":"csrf_cookie_present","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:54:04.411Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:54:04.423Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:54:04 +0000] \"GET /api/products/codex-variant-ui-1781823030011 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:14.581Z","level":"info","event":"csrf_cookie_present","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:14.581Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:14.586Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:14 +0000] \"GET /api/products/codex-variant-ui-1781823030011 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:14.587Z","level":"info","event":"csrf_cookie_present","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:14.587Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:14.590Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:14 +0000] \"GET /api/products/codex-variant-ui-1781823030011 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:14.591Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:14.592Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:14.594Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:14 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:14.595Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:14.596Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:14.598Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:14 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:30.906Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:30.907Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:30.909Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:30 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:30.913Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:30.914Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:30.915Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:30 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:49.307Z","level":"info","event":"csrf_cookie_present","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:49.308Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:49.310Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:49 +0000] \"GET /api/products/codex-variant-ui-1781823030011 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:49.311Z","level":"info","event":"csrf_cookie_present","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:49.311Z","level":"info","event":"csrf_validation_skipped","path":"/api/products/codex-variant-ui-1781823030011","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:49.314Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:49 +0000] \"GET /api/products/codex-variant-ui-1781823030011 HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:49.316Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:49.316Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:49.318Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:49 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:49.320Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:49.322Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:49.326Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:49 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:53.989Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:53.991Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:53.994Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:53 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:55:53.998Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:55:54.000Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:55:54.003Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:55:54 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:56:30.022Z","level":"info","event":"csrf_cookie_present","path":"/api/products?featured=true","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:56:30.025Z","level":"info","event":"csrf_validation_skipped","path":"/api/products?featured=true","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:56:30.029Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:56:30 +0000] \"GET /api/products?featured=true HTTP/1.1\" 200 2395 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:56:30.030Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:56:30.031Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:56:30.033Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:56:30 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:56:30.035Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:56:30.039Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:56:30.041Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:56:30 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:56:30.043Z","level":"info","event":"csrf_cookie_present","path":"/api/products?featured=true","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:56:30.045Z","level":"info","event":"csrf_validation_skipped","path":"/api/products?featured=true","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T22:56:30.053Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:56:30 +0000] \"GET /api/products?featured=true HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T22:59:23.883Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/login","method":"POST","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T22:59:23.884Z","level":"info","event":"csrf_validation_passed","path":"/api/auth/login","method":"POST","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T22:59:24.188Z","level":"info","event":"admin_password_verified","adminId":1,"username":"admin","ip":"loopback","emailOtpEnabled":true}
+{"timestamp":"2026-06-18T22:59:27.501Z","level":"info","event":"security_email_sent","to":"y***@gmail.com","subject":"Admin sign-in verification code","provider":"gmail","host":"smtp.gmail.com","port":465,"secure":true}
+{"timestamp":"2026-06-18T22:59:27.503Z","level":"info","event":"admin_email_otp_sent","adminId":1,"username":"admin","deliveryMode":"smtp","delivered":true,"expiresAt":"2026-06-18T23:04:24.191Z"}
+{"timestamp":"2026-06-18T22:59:27.526Z","level":"info","event":"step_token_created","adminId":1,"username":"admin","tokenType":"login-email-otp","jwtId":"699df641-7272-410c-a25a-95390feafa3b","expiresIn":"10m"}
+{"timestamp":"2026-06-18T22:59:27.527Z","level":"info","event":"admin_login_requires_email_otp","adminId":1,"username":"admin","ip":"loopback"}
+{"timestamp":"2026-06-18T22:59:27.529Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:22:59:27 +0000] \"POST /api/auth/login HTTP/1.1\" 202 549 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.642Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/verify-2fa","method":"POST","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.643Z","level":"info","event":"csrf_validation_passed","path":"/api/auth/verify-2fa","method":"POST","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:00:00.658Z","level":"info","event":"refresh_token_created","adminId":1,"sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","tokenFamily":"bdfee71a-29fd-453b-b698-ff2c496a0b9b","tokenId":"f0ddea8c-7365-4c0f-b2eb-6ddb65d9ceee","expiresIn":"7d"}
+{"timestamp":"2026-06-18T23:00:00.659Z","level":"info","event":"access_token_created","adminId":1,"sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","jwtId":"30c726e4-ed5c-4ea6-a26f-b2ca9bc82b28","expiresIn":"15m"}
+{"timestamp":"2026-06-18T23:00:00.660Z","level":"info","event":"admin_session_create_started","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","tokenFamily":"bdfee71a-29fd-453b-b698-ff2c496a0b9b","tokenId":"f0ddea8c-7365-4c0f-b2eb-6ddb65d9ceee","suspicious":false,"ip":"loopback","countryCode":"","hasDeviceFingerprint":true,"deviceLabel":"Windows / fr"}
+{"timestamp":"2026-06-18T23:00:00.667Z","level":"info","event":"auth_cookies_set","accessCookieName":"ws_access","refreshCookieName":"ws_refresh","csrfCookieName":"ws_csrf","accessCookieIssued":true,"refreshCookieIssued":true,"csrfCookieIssued":true,"sameSite":"lax","secure":false,"accessMaxAgeMs":900000,"refreshMaxAgeMs":604800000}
+{"timestamp":"2026-06-18T23:00:00.668Z","level":"info","event":"admin_session_created","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","suspicious":false,"expiresAt":"2026-06-25T23:00:00.660Z","lastSeenAt":"2026-06-18T23:00:00Z","accessCookieName":"ws_access","refreshCookieName":"ws_refresh","csrfCookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.668Z","level":"audit","event":"admin_login_succeeded","adminId":1,"username":"admin","ip":"loopback","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","suspicious":false,"emailOtp":true}
+{"timestamp":"2026-06-18T23:00:00.669Z","level":"info","event":"admin_email_otp_completed","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","suspicious":false}
+{"timestamp":"2026-06-18T23:00:00.669Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"POST /api/auth/verify-2fa HTTP/1.1\" 200 204 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.681Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/me","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.683Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/me","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.688Z","level":"info","event":"auth_middleware_accepted","path":"/api/auth/me","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.689Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/auth/me","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.691Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/auth/me HTTP/1.1\" 200 150 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.693Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/me","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.694Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/me","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.697Z","level":"info","event":"auth_middleware_accepted","path":"/api/auth/me","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.698Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/auth/me","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.699Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/auth/me HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.709Z","level":"info","event":"csrf_cookie_present","path":"/api/settings","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.712Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.717Z","level":"info","event":"auth_middleware_accepted","path":"/api/settings","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.717Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/settings","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.720Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/settings HTTP/1.1\" 200 315 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.721Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/sessions","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.722Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/sessions","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.724Z","level":"info","event":"auth_middleware_accepted","path":"/api/auth/sessions","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.725Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/auth/sessions","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.726Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/auth/sessions HTTP/1.1\" 200 946 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.728Z","level":"info","event":"csrf_cookie_present","path":"/api/settings","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.728Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.734Z","level":"info","event":"auth_middleware_accepted","path":"/api/settings","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.735Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/settings","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.737Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/settings HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.738Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/sessions","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.739Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/sessions","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.742Z","level":"info","event":"auth_middleware_accepted","path":"/api/auth/sessions","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.743Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/auth/sessions","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.744Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/auth/sessions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.750Z","level":"info","event":"csrf_cookie_present","path":"/api/admin/stats","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.752Z","level":"info","event":"csrf_validation_skipped","path":"/api/admin/stats","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.755Z","level":"info","event":"auth_middleware_accepted","path":"/api/admin/stats","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.756Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/admin/stats","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.759Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/admin/stats HTTP/1.1\" 200 178 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.760Z","level":"info","event":"csrf_cookie_present","path":"/api/products","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.761Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.767Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/products HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.769Z","level":"info","event":"csrf_cookie_present","path":"/api/orders","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.770Z","level":"info","event":"csrf_validation_skipped","path":"/api/orders","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.773Z","level":"info","event":"auth_middleware_accepted","path":"/api/orders","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.774Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/orders","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.777Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/orders HTTP/1.1\" 200 1089 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.779Z","level":"info","event":"csrf_cookie_present","path":"/api/admin/stats","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.780Z","level":"info","event":"csrf_validation_skipped","path":"/api/admin/stats","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.784Z","level":"info","event":"auth_middleware_accepted","path":"/api/admin/stats","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.785Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/admin/stats","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.788Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/admin/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.790Z","level":"info","event":"csrf_cookie_present","path":"/api/products","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.791Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.800Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/products HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:00:00.805Z","level":"info","event":"csrf_cookie_present","path":"/api/orders","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:00:00.807Z","level":"info","event":"csrf_validation_skipped","path":"/api/orders","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:00:00.811Z","level":"info","event":"auth_middleware_accepted","path":"/api/orders","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:00:00.812Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/orders","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:00:00.814Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:00:00 +0000] \"GET /api/orders HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:06:14.407Z","level":"info","event":"csrf_cookie_present","path":"/api/products/6","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:06:14.408Z","level":"info","event":"csrf_validation_passed","path":"/api/products/6","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:06:14.416Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/6","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:06:14.416Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/6","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:06:14.427Z","level":"audit","event":"product_deleted","productId":6,"slug":"signature-night","adminId":1,"username":"admin"}
+{"timestamp":"2026-06-18T23:06:14.428Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:06:14 +0000] \"DELETE /api/products/6 HTTP/1.1\" 204 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:06:21.332Z","level":"info","event":"csrf_cookie_present","path":"/api/products/1","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:06:21.334Z","level":"info","event":"csrf_validation_passed","path":"/api/products/1","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:06:21.357Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/1","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:06:21.357Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/1","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:06:21.365Z","level":"audit","event":"product_deleted","productId":1,"slug":"royal-chronograph","adminId":1,"username":"admin"}
+{"timestamp":"2026-06-18T23:06:21.366Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:06:21 +0000] \"DELETE /api/products/1 HTTP/1.1\" 204 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:06:27.409Z","level":"info","event":"csrf_cookie_present","path":"/api/products/2","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:06:27.411Z","level":"info","event":"csrf_validation_passed","path":"/api/products/2","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:06:27.434Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/2","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:06:27.434Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/2","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:06:27.441Z","level":"audit","event":"product_deleted","productId":2,"slug":"heritage-automatic","adminId":1,"username":"admin"}
+{"timestamp":"2026-06-18T23:06:27.443Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:06:27 +0000] \"DELETE /api/products/2 HTTP/1.1\" 204 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:06:32.221Z","level":"info","event":"csrf_cookie_present","path":"/api/products/5","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:06:32.223Z","level":"info","event":"csrf_validation_passed","path":"/api/products/5","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:06:32.246Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/5","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:06:32.246Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/5","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:06:32.252Z","level":"audit","event":"product_deleted","productId":5,"slug":"azure-skeleton","adminId":1,"username":"admin"}
+{"timestamp":"2026-06-18T23:06:32.254Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:06:32 +0000] \"DELETE /api/products/5 HTTP/1.1\" 204 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:06:39.648Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:06:39.649Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:06:39.677Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:06:39.677Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:06:39.679Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:06:39 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:06:42.626Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:06:42.627Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:06:42.651Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:06:42.652Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:06:42.653Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:06:42 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:06:51.446Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:06:51.447Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:06:51.466Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:06:51.467Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:06:51.472Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:06:51 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:07:05.333Z","level":"info","event":"csrf_cookie_present","path":"/api/orders/1/status","method":"PATCH","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:07:05.334Z","level":"info","event":"csrf_validation_passed","path":"/api/orders/1/status","method":"PATCH","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:07:05.357Z","level":"info","event":"auth_middleware_accepted","path":"/api/orders/1/status","method":"PATCH","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:07:05.358Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/orders/1/status","method":"PATCH","adminId":1}
+{"timestamp":"2026-06-18T23:07:05.366Z","level":"audit","event":"order_status_updated","orderId":1,"status":"CANCELLED","adminId":1,"username":"admin"}
+{"timestamp":"2026-06-18T23:07:05.367Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:07:05 +0000] \"PATCH /api/orders/1/status HTTP/1.1\" 200 1088 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:07:27.747Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:07:27.748Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:07:27.759Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:07:27.760Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:07:27.763Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:07:27 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:07:36.029Z","level":"info","event":"csrf_cookie_present","path":"/api/products/3","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:07:36.031Z","level":"info","event":"csrf_validation_passed","path":"/api/products/3","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:07:36.056Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/3","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:07:36.057Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/3","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:07:36.065Z","level":"audit","event":"product_deleted","productId":3,"slug":"blue-gmt","adminId":1,"username":"admin"}
+{"timestamp":"2026-06-18T23:07:36.066Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:07:36 +0000] \"DELETE /api/products/3 HTTP/1.1\" 204 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:07:39.580Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:07:39.581Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:07:39.604Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:07:39.605Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:07:39.606Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:07:39 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:07:42.835Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:07:42.837Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:07:42.860Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:07:42.861Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:07:42.863Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:07:42 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:07:47.323Z","level":"info","event":"csrf_cookie_present","path":"/api/products/4","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:07:47.325Z","level":"info","event":"csrf_validation_passed","path":"/api/products/4","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:07:47.348Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/4","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:07:47.348Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/4","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:07:47.355Z","level":"audit","event":"product_deleted","productId":4,"slug":"obsidian-sport","adminId":1,"username":"admin"}
+{"timestamp":"2026-06-18T23:07:47.355Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:07:47 +0000] \"DELETE /api/products/4 HTTP/1.1\" 204 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:07:50.224Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:07:50.226Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:07:50.250Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:07:50.250Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:07:50.251Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:07:50 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:07:53.574Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:07:53.576Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:07:53.587Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:07:53.588Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:07:53.592Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:07:53 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:08:04.049Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:08:04.051Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:08:04.075Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:08:04.076Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:08:04.080Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:08:04 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:08:21.571Z","level":"info","event":"csrf_cookie_present","path":"/api/products/7","method":"DELETE","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:08:21.572Z","level":"info","event":"csrf_validation_passed","path":"/api/products/7","method":"DELETE","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:08:21.595Z","level":"info","event":"auth_middleware_accepted","path":"/api/products/7","method":"DELETE","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:08:21.596Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/products/7","method":"DELETE","adminId":1}
+{"timestamp":"2026-06-18T23:08:21.598Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:08:21 +0000] \"DELETE /api/products/7 HTTP/1.1\" 400 67 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:09:03.214Z","level":"info","event":"csrf_cookie_present","path":"/api/orders/1/status","method":"PATCH","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:09:03.215Z","level":"info","event":"csrf_validation_passed","path":"/api/orders/1/status","method":"PATCH","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:09:03.224Z","level":"info","event":"auth_middleware_accepted","path":"/api/orders/1/status","method":"PATCH","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:09:03.225Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/orders/1/status","method":"PATCH","adminId":1}
+{"timestamp":"2026-06-18T23:09:03.236Z","level":"audit","event":"order_status_updated","orderId":1,"status":"PENDING","adminId":1,"username":"admin"}
+{"timestamp":"2026-06-18T23:09:03.236Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:09:03 +0000] \"PATCH /api/orders/1/status HTTP/1.1\" 200 1086 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.229Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/me","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.230Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/me","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.231Z","level":"warn","event":"auth_middleware_rejected","path":"/api/auth/me","method":"GET","reason":"missing_access_token","hasAccessCookie":false,"hasAuthorizationHeader":false}
+{"timestamp":"2026-06-18T23:28:51.232Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/auth/me HTTP/1.1\" 401 37 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.234Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.235Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.237Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.238Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/me","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.239Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/me","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.240Z","level":"warn","event":"auth_middleware_rejected","path":"/api/auth/me","method":"GET","reason":"missing_access_token","hasAccessCookie":false,"hasAuthorizationHeader":false}
+{"timestamp":"2026-06-18T23:28:51.241Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/auth/me HTTP/1.1\" 401 37 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.242Z","level":"info","event":"csrf_cookie_present","path":"/api/settings/public","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.242Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings/public","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.244Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/settings/public HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.262Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/refresh","method":"POST","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.263Z","level":"info","event":"csrf_validation_passed","path":"/api/auth/refresh","method":"POST","origin":"http://localhost:5173"}
+{"timestamp":"2026-06-18T23:28:51.266Z","level":"info","event":"refresh_token_created","adminId":1,"sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","tokenFamily":"bdfee71a-29fd-453b-b698-ff2c496a0b9b","tokenId":"6ba0eedf-a177-426d-b9df-2ea9ac3f1278","expiresIn":"7d"}
+{"timestamp":"2026-06-18T23:28:51.267Z","level":"info","event":"access_token_created","adminId":1,"sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","jwtId":"18210ecc-dc05-43f1-9200-f1805e02101a","expiresIn":"15m"}
+{"timestamp":"2026-06-18T23:28:51.275Z","level":"info","event":"auth_cookies_set","accessCookieName":"ws_access","refreshCookieName":"ws_refresh","csrfCookieName":"ws_csrf","accessCookieIssued":true,"refreshCookieIssued":true,"csrfCookieIssued":true,"sameSite":"lax","secure":false,"accessMaxAgeMs":900000,"refreshMaxAgeMs":604800000}
+{"timestamp":"2026-06-18T23:28:51.276Z","level":"info","event":"admin_session_refreshed","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","tokenFamily":"bdfee71a-29fd-453b-b698-ff2c496a0b9b","suspicious":false}
+{"timestamp":"2026-06-18T23:28:51.277Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"POST /api/auth/refresh HTTP/1.1\" 200 129 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.293Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/me","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.294Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/me","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.296Z","level":"info","event":"auth_middleware_accepted","path":"/api/auth/me","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.297Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/auth/me","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.299Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/auth/me HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.303Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/me","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.304Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/me","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.307Z","level":"info","event":"auth_middleware_accepted","path":"/api/auth/me","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.308Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/auth/me","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.309Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/auth/me HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.314Z","level":"info","event":"csrf_cookie_present","path":"/api/settings","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.315Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.319Z","level":"info","event":"auth_middleware_accepted","path":"/api/settings","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.320Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/settings","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.322Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/settings HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.323Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/sessions","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.324Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/sessions","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.327Z","level":"info","event":"auth_middleware_accepted","path":"/api/auth/sessions","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.328Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/auth/sessions","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.330Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/auth/sessions HTTP/1.1\" 200 946 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.331Z","level":"info","event":"csrf_cookie_present","path":"/api/settings","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.332Z","level":"info","event":"csrf_validation_skipped","path":"/api/settings","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.336Z","level":"info","event":"auth_middleware_accepted","path":"/api/settings","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.337Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/settings","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.339Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/settings HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.341Z","level":"info","event":"csrf_cookie_present","path":"/api/auth/sessions","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.342Z","level":"info","event":"csrf_validation_skipped","path":"/api/auth/sessions","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.344Z","level":"info","event":"auth_middleware_accepted","path":"/api/auth/sessions","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.345Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/auth/sessions","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.347Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/auth/sessions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.357Z","level":"info","event":"csrf_cookie_present","path":"/api/admin/stats","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.357Z","level":"info","event":"csrf_validation_skipped","path":"/api/admin/stats","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.360Z","level":"info","event":"auth_middleware_accepted","path":"/api/admin/stats","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.360Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/admin/stats","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.363Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/admin/stats HTTP/1.1\" 200 178 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.364Z","level":"info","event":"csrf_cookie_present","path":"/api/products","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.365Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.368Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/products HTTP/1.1\" 200 601 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.372Z","level":"info","event":"csrf_cookie_present","path":"/api/orders","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.373Z","level":"info","event":"csrf_validation_skipped","path":"/api/orders","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.376Z","level":"info","event":"auth_middleware_accepted","path":"/api/orders","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.378Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/orders","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.382Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/orders HTTP/1.1\" 200 1089 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.384Z","level":"info","event":"csrf_cookie_present","path":"/api/admin/stats","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.385Z","level":"info","event":"csrf_validation_skipped","path":"/api/admin/stats","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.389Z","level":"info","event":"auth_middleware_accepted","path":"/api/admin/stats","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.390Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/admin/stats","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.392Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/admin/stats HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.394Z","level":"info","event":"csrf_cookie_present","path":"/api/products","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.395Z","level":"info","event":"csrf_validation_skipped","path":"/api/products","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.397Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/products HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:28:51.399Z","level":"info","event":"csrf_cookie_present","path":"/api/orders","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:28:51.400Z","level":"info","event":"csrf_validation_skipped","path":"/api/orders","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:28:51.408Z","level":"info","event":"auth_middleware_accepted","path":"/api/orders","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:28:51.409Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/orders","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:28:51.413Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:28:51 +0000] \"GET /api/orders HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:29:18.173Z","level":"info","event":"csrf_cookie_present","path":"/api/security/center","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:29:18.174Z","level":"info","event":"csrf_validation_skipped","path":"/api/security/center","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:29:18.182Z","level":"info","event":"auth_middleware_accepted","path":"/api/security/center","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:29:18.183Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/security/center","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:29:18.188Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:29:18 +0000] \"GET /api/security/center HTTP/1.1\" 200 3634 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
+{"timestamp":"2026-06-18T23:29:18.190Z","level":"info","event":"csrf_cookie_present","path":"/api/security/center","method":"GET","cookieName":"ws_csrf"}
+{"timestamp":"2026-06-18T23:29:18.191Z","level":"info","event":"csrf_validation_skipped","path":"/api/security/center","method":"GET","reason":"safe_method"}
+{"timestamp":"2026-06-18T23:29:18.193Z","level":"info","event":"auth_middleware_accepted","path":"/api/security/center","method":"GET","adminId":1,"username":"admin","sessionId":"3c37e690-ca57-42ae-997c-8650e19e8ab6","mustChangePassword":false,"twoFactorEnabled":false}
+{"timestamp":"2026-06-18T23:29:18.194Z","level":"info","event":"admin_ip_allowlist_skipped","path":"/api/security/center","method":"GET","adminId":1}
+{"timestamp":"2026-06-18T23:29:18.199Z","level":"info","event":"http_request","message":"::1 - - [18/Jun/2026:23:29:18 +0000] \"GET /api/security/center HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36\""}
